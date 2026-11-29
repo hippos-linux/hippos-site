@@ -700,10 +700,10 @@
       "version": "latest",
       "download_size": 0,
       "script": {
-        "url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.12/install.sh",
-        "sha256": "42c04cdd33dfcc24b4f2cee419941987d8db533bd9cd3e7bec652e6d9831c49d",
+        "url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.14/install.sh",
+        "sha256": "8f20287918de2fc0b3eaba7dd05730865447af0acf0e7b1e40017337bd6623f0",
         "env": {
-          "LUNA_REF": "v1.0.12"
+          "LUNA_REF": "v1.0.14"
         },
         "latest": {
           "repo": "rmach89/luna-batocera-hippos",
@@ -716,8 +716,8 @@
         "/userdata/system/add-ons/luna/uninstall.sh"
       ],
       "installed_path": "/userdata/system/configs/emulationstation/es_systems_luna.cfg",
-      "icon_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.12/system/add-ons/luna/luna-icon.png",
-      "preview_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.12/system/add-ons/luna/luna.png"
+      "icon_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.14/system/add-ons/luna/luna-icon.png",
+      "preview_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.14/system/add-ons/luna/luna.png"
     },
     {
       "id": "app-kodi",
