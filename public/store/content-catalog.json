@@ -600,10 +600,10 @@
       "version": "latest",
       "download_size": 0,
       "script": {
-        "url": "https://raw.githubusercontent.com/rmach89/xcloud-batocera-hippos/v1.3.4/install.sh",
+        "url": "https://raw.githubusercontent.com/rmach89/xcloud-batocera-hippos/v1.3.6/install.sh",
         "sha256": "783fd3af51af0333179335b39a68252c6992f90b92d9b4fbe0037266ed7d077c",
         "env": {
-          "XCLOUD_TAG": "v1.3.4"
+          "XCLOUD_TAG": "v1.3.6"
         },
         "latest": {
           "repo": "rmach89/xcloud-batocera-hippos",
@@ -616,8 +616,8 @@
         "/userdata/system/add-ons/xcloud/uninstall.sh"
       ],
       "installed_path": "/userdata/system/configs/emulationstation/es_systems_xcloud.cfg",
-      "icon_url": "https://raw.githubusercontent.com/rmach89/xcloud-batocera-hippos/v1.3.4/system/add-ons/xcloud/xcloud-icon.png",
-      "preview_url": "https://raw.githubusercontent.com/rmach89/xcloud-batocera-hippos/v1.3.4/system/add-ons/xcloud/xcloud.png"
+      "icon_url": "https://raw.githubusercontent.com/rmach89/xcloud-batocera-hippos/v1.3.6/system/add-ons/xcloud/xcloud-icon.png",
+      "preview_url": "https://raw.githubusercontent.com/rmach89/xcloud-batocera-hippos/v1.3.6/system/add-ons/xcloud/xcloud.png"
     },
     {
       "id": "webapp-crunchyroll",
@@ -700,10 +700,10 @@
       "version": "latest",
       "download_size": 0,
       "script": {
-        "url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.11/install.sh",
+        "url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.12/install.sh",
         "sha256": "42c04cdd33dfcc24b4f2cee419941987d8db533bd9cd3e7bec652e6d9831c49d",
         "env": {
-          "LUNA_REF": "v1.0.11"
+          "LUNA_REF": "v1.0.12"
         },
         "latest": {
           "repo": "rmach89/luna-batocera-hippos",
@@ -716,8 +716,8 @@
         "/userdata/system/add-ons/luna/uninstall.sh"
       ],
       "installed_path": "/userdata/system/configs/emulationstation/es_systems_luna.cfg",
-      "icon_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.11/system/add-ons/luna/luna-icon.png",
-      "preview_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.11/system/add-ons/luna/luna.png"
+      "icon_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.12/system/add-ons/luna/luna-icon.png",
+      "preview_url": "https://raw.githubusercontent.com/rmach89/luna-batocera-hippos/v1.0.12/system/add-ons/luna/luna.png"
     },
     {
       "id": "app-kodi",
