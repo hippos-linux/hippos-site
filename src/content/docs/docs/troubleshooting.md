@@ -9,7 +9,7 @@ If your problem isn't here, ask in the **Support** forum for your device on the 
 
 - **PC**: turn Secure Boot off and make sure the firmware boots in UEFI mode.
 - Try another USB port, or write the image again; a bad write is common.
-- **Raspberry Pi / RK3326**: try another card. Cheap cards often fail.
+- **Raspberry Pi / handhelds**: try another card. Cheap cards often fail.
 
 ## Black screen or frozen splash
 

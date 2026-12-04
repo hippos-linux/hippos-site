@@ -1,0 +1,31 @@
+<dialog
+	class="lightbox m-auto max-h-none max-w-none cursor-zoom-out border-0 bg-transparent p-0 backdrop:bg-black/85"
+	aria-label="Enlarged image"
+>
+	<img class="block max-h-[92vh] max-w-[95vw] object-contain" alt="" />
+</dialog>
+
+<script>
+	const dialog = document.querySelector<HTMLDialogElement>('dialog.lightbox')!;
+	const image = dialog.querySelector('img')!;
+
+	for (const link of document.querySelectorAll<HTMLAnchorElement>('a[data-lightbox]')) {
+		link.addEventListener('click', (event) => {
+			if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey) return;
+			event.preventDefault();
+			image.src = link.href;
+			image.alt = link.querySelector('img')?.alt ?? '';
+			dialog.showModal();
+			history.pushState({ lightbox: true }, '');
+		});
+	}
+
+	dialog.addEventListener('click', () => history.back());
+	dialog.addEventListener('cancel', (event) => {
+		event.preventDefault();
+		history.back();
+	});
+	window.addEventListener('popstate', () => {
+		if (dialog.open) dialog.close();
+	});
+</script>

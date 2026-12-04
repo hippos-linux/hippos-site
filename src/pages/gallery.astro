@@ -1,5 +1,6 @@
 ---
 import Page from '../layouts/Page.astro';
+import Lightbox from '../components/Lightbox.astro';
 import systemCarousel from '../assets/gallery/system-carousel.webp';
 import gameList from '../assets/gallery/game-list.webp';
 import netplayLobby from '../assets/gallery/netplay-lobby.webp';
@@ -57,7 +58,7 @@ const [featured, ...rest] = screenshots;
 		</header>
 
 		<figure class="m-0 mb-6 overflow-hidden border border-white/10 bg-white/[0.045] md:mb-8">
-			<a href={featured.image.src}>
+			<a href={featured.image.src} class="cursor-zoom-in" data-lightbox>
 				<img class="block w-full" src={featured.image.src} width={featured.image.width} height={featured.image.height} alt={featured.title} />
 			</a>
 			<figcaption class="p-5 md:p-6">
@@ -70,7 +71,7 @@ const [featured, ...rest] = screenshots;
 			{rest.map(({ image, title, description }) => (
 				<li>
 					<figure class="m-0 h-full overflow-hidden border border-white/10 bg-white/[0.045] transition hover:border-hippo-blue/50">
-						<a href={image.src}>
+						<a href={image.src} class="cursor-zoom-in" data-lightbox>
 							<img class="block w-full" src={image.src} width={image.width} height={image.height} alt={title} loading="lazy" />
 						</a>
 						<figcaption class="p-5">
@@ -82,4 +83,5 @@ const [featured, ...rest] = screenshots;
 			))}
 		</ul>
 	</main>
+	<Lightbox />
 </Page>

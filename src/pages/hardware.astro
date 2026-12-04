@@ -5,7 +5,7 @@ import DocPage from '../layouts/DocPage.astro';
 <DocPage
 	eyebrow="Hardware"
 	title="What it runs on"
-	description="HippOS runs on x86-64 PCs and handhelds, the Raspberry Pi 4 and 5, and RK3326 handhelds such as the R36S. This is what the current beta supports and what's still rough."
+	description="HippOS runs on x86-64 PCs and handhelds, the Raspberry Pi 4 and 5, and RK3326 and RK3566 handhelds such as the R36S and RG353. This is what the current beta supports and what's still rough."
 >
 	<h2 id="minimum-specs">Minimum specs</h2>
 	<p>Enough to boot HippOS and play older systems on a PC. The lowest hardware a beta tester has run it on is a 2016 Celeron N3160 with 4 GB of RAM. For the Raspberry Pi, see <a href="#raspberry-pi">Raspberry Pi</a>.</p>
@@ -49,10 +49,18 @@ import DocPage from '../layouts/DocPage.astro';
 
 	<h2 id="rk3326">RK3326 handhelds (experimental)</h2>
 	<ul>
-		<li><strong>Models:</strong> R36S and its clones, Anbernic RG351M/RG351V, Odroid Go 2/3/Super, Powkiddy RGB10, GameForce Chi, MagicX XU10 and XU-Mini M, R33S, BatleXP G350 and XiFan models, from one image (<a href="/download#arm64-rk3326">download</a>). Most testing so far has been on the original R36S.</li>
+		<li><strong>Models:</strong> R36S and its clones, Anbernic RG351, Odroid Go 2/3/Super, Powkiddy RGB10 and RGB10 Max, GameForce Chi, MagicX XU10, R33S, XiFan models and more, 77 in all, from one image (<a href="/download#arm64-rk3326">download</a>). Most testing so far has been on the original R36S.</li>
 		<li><strong>Storage:</strong> a microSD card of 16 GB or more in the first card slot. Games can stay on a card in the second slot.</li>
-		<li><strong>Screen:</strong> the R36S and its clones need the <code>.dtb</code> from their original card, and some other models need a file from the card's <code>devices</code> folder. The <a href="/install">install guide</a> has the steps.</li>
+		<li><strong>Screen:</strong> most models are set up from <strong>HippOS Setup.html</strong> on the card after writing it; the R36S and its clones also need the <code>.dtb</code> from their original card. The <a href="/install">install guide</a> has the steps, and the <a href="/download">download page</a> search tells you what yours needs.</li>
 		<li><strong>What it plays:</strong> systems up to PlayStation and most handheld systems. There's no Wi-Fi on the R36S; use a USB Wi-Fi adapter.</li>
+	</ul>
+
+	<h2 id="rk3566">RK3566 / RK3568 handhelds (experimental)</h2>
+	<ul>
+		<li><strong>Models:</strong> Anbernic RG353 series, RG503, RG ARC, RG DS and RG DS Plus, Powkiddy RGB30, RK2023, RGB10 Max 3, RGB20 Pro, RGB20SX, X55, X35S and X35H, and the MiniLoong Pocket 1, from one image (<a href="/download#arm64-rk3566">download</a>). Very little testing on real hardware so far.</li>
+		<li><strong>Storage:</strong> a microSD card of 16 GB or more in the first card slot. Handhelds with built-in storage can run HippOS from it and keep games and saves on the card.</li>
+		<li><strong>Setup:</strong> the RG353, RG503, RG ARC, RGB30, RK2023, RGB10 Max 3 and RGB20 Pro need nothing; other models are set up from <strong>HippOS Setup.html</strong> on the card after writing it.</li>
+		<li><strong>What it plays:</strong> everything the RK3326 image does, with more headroom for PlayStation and the bigger handheld systems.</li>
 	</ul>
 
 	<h2>Controllers &amp; input</h2>

@@ -38,7 +38,7 @@ export default defineConfig({
 			lastUpdated: true,
 			sidebar: [
 				{ label: "Start here", items: [{ label: "Overview", link: "/docs/" }, "docs/installation", "docs/first-boot", "docs/adding-roms", "docs/updates"] },
-				{ label: "Devices", items: ["docs/devices/pc-handhelds", "docs/devices/raspberry-pi", "docs/devices/rk3326"] },
+				{ label: "Devices", items: ["docs/devices/pc-handhelds", "docs/devices/raspberry-pi", "docs/devices/rk3326", "docs/devices/rk3566"] },
 				{ label: "Using HippOS", items: ["docs/controllers", "docs/display", "docs/gpu", "docs/settings", "docs/desktop", "docs/storage", "docs/saves-and-bios"] },
 				{ label: "Games and apps", items: ["docs/pc-games", "docs/portmaster", "docs/store", "docs/scraping", "docs/retroachievements", "docs/netplay"] },
 				{ label: "Systems", items: [{ label: "All systems", link: "/docs/systems/" }, { label: "Table of systems", link: "/docs/systems/list/" }, ...systemSidebar] },

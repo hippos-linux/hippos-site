@@ -49,24 +49,29 @@ import { DOCS_URL } from '../consts';
 		works too, the same way as on Linux.
 	</p>
 
-	<h2>3. RK3326 handhelds: set up the screen</h2>
+	<h2>3. Rockchip handhelds: set up the card</h2>
 	<p>
 		Skip this on a PC or Raspberry Pi. Do it before the first boot: after writing, the card shows up on your computer
-		as a small drive. What to do depends on your handheld:
+		as a small drive. The device search on the <a href="/download">download page</a> tells you whether your handheld
+		needs it.
 	</p>
 	<ul>
-		<li><strong>Odroid Go 2/3/Super, Anbernic RG351M/RG351V, Powkiddy RGB10, GameForce Chi, MagicX XU10:</strong> nothing, go straight to booting.</li>
 		<li>
-			<strong>R36S and its clones:</strong> their screens differ from unit to unit. Put the handheld's original card
-			in your computer, open its <strong>BOOT</strong> partition and copy its <code>.dtb</code> file (for example
-			<code>rk3326-r36s-linux.dtb</code>) into the <code>stock</code> folder on the HippOS card. Copy only one file,
-			and leave out files ending in <code>-uboot.dtb</code>.
+			<strong>Models HippOS recognises by itself</strong> (Odroid Go 2/3/Super, Anbernic RG351M/RG351V, Powkiddy
+			RGB10, GameForce Chi, MagicX XU10 on RK3326; the RG353 series, RG503, RG ARC, Powkiddy RGB30, RK2023, RGB10 Max 3
+			and RGB20 Pro on RK3566): nothing, go straight to booting.
 		</li>
 		<li>
-			<strong>R33S, EE clone, MagicX XU-Mini M, BatleXP G350 and XiFan models:</strong> open the
-			<code>devices</code> folder on the HippOS card, copy your model's file to the top of the card and rename the
-			copy to <code>fdtfile.txt</code>. <code>devices/README.txt</code> lists which file is which. If an EE clone's
-			screen stays blank, also copy the <code>.dtb</code> as for the R36S.
+			<strong>Every other model:</strong> open <strong>HippOS Setup.html</strong> on the card's <strong>Tools</strong>
+			drive in Chrome or Edge and pick your handheld. For the R36S and its clones it also asks for the
+			<code>.dtb</code> file from the <strong>BOOT</strong> partition of the handheld's original card (for example
+			<code>rk3326-r36s-linux.dtb</code>), because their screens differ from unit to unit.
+		</li>
+		<li>
+			<strong>Without Chrome or Edge:</strong> copy your model's file from the <code>devices</code> folder to the top
+			of the card and rename the copy to <code>fdtfile.txt</code>; <code>devices/README.txt</code> lists which file
+			is which. For an R36S or clone, copy the original card's <code>.dtb</code> into the <code>stock</code> folder
+			instead, leaving out files ending in <code>-uboot.dtb</code>.
 		</li>
 	</ul>
 
@@ -83,7 +88,7 @@ import { DOCS_URL } from '../consts';
 		</li>
 		<li><strong>Raspberry Pi:</strong> put the card or USB drive in and switch it on. The Pi boots from it by itself.</li>
 		<li>
-			<strong>RK3326 handheld:</strong> put the card in the <strong>first</strong> card slot and switch on. On an
+			<strong>RK3326 or RK3566 handheld:</strong> put the card in the <strong>first</strong> card slot and switch on. On an
 			R36S the screen stays blank on the first boot while HippOS sets it up from the <code>.dtb</code>, then it
 			restarts by itself.
 		</li>

@@ -62,4 +62,12 @@ export const DEVICE_GROUPS: DeviceGroup[] = [
 			{ name: 'RG351M/V, Odroid Go, RGB10 and others', status: 'unreported' },
 		],
 	},
+	{
+		title: 'RK3566 / RK3568 handhelds',
+		image: 'RK3566 / RK3568 image',
+		devices: [
+			{ name: 'MiniLoong Pocket 1', status: 'experimental' },
+			{ name: 'RG353, RG503, RG ARC, RGB30, X55 and others', status: 'unreported' },
+		],
+	},
 ];

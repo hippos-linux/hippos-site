@@ -5,7 +5,7 @@ description: "Logging in over the network and editing settings by hand."
 
 ## SSH
 
-**Main Menu** → **System Settings** → **Services** turns SSH on or off. It's on by default on the PC and Raspberry Pi images and off on RK3326.
+**Main Menu** → **System Settings** → **Services** turns SSH on or off. It's on by default on the PC and Raspberry Pi images and off on the RK3326 and RK3566 handheld images.
 
 Log in as `hippos` (password `linux`):
 

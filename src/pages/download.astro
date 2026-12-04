@@ -2,6 +2,7 @@
 export const prerender = false;
 
 import Page from '../layouts/Page.astro';
+import DeviceFinder from '../components/DeviceFinder.astro';
 import DiscordSignIn from '../components/DiscordSignIn.astro';
 import ImageDownload from '../components/ImageDownload.astro';
 import { IMAGES } from '../data/images';
@@ -26,9 +27,11 @@ const manifest = await readStableManifest(env?.HIPPOS_IMAGES);
 			</p>
 		</header>
 
+		<DeviceFinder />
+
 		{!canDownload && <div class="mb-12"><DiscordSignIn /></div>}
 
-		<div class="grid gap-6 md:grid-cols-3">
+		<div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
 			{IMAGES.map((image) => (
 				<section id={image.target} class="flex flex-col overflow-hidden border border-white/10 bg-white/[0.03]">
 					<div class="bg-gradient-to-br from-hippo-violet/15 to-hippo-blue/10 p-6">

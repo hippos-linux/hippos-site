@@ -29,9 +29,18 @@ export const IMAGES: ImageInfo[] = [
 		target: 'arm64-rk3326',
 		title: 'RK3326 handhelds',
 		summary:
-			'R36S, Anbernic RG351M/RG351V, Odroid Go 2/3/Super, Powkiddy RGB10 and others. R36S: copy the .dtb from its original card into the stock folder on the boot partition before the first boot, so HippOS can set up its screen. Odroid Go, RG351M/V and RGB10 need nothing; for other models see devices/README.txt on the boot partition. Boot from the first card slot.',
+			'R36S and its clones, Anbernic RG351, Odroid Go, Powkiddy RGB10 and more: 77 models in all. Use the search above to check yours and whether it needs setting up before the first boot. Boot from the first card slot.',
 		media: 'A microSD card of 16 GB or more. About 4 GB to download, 10 GB once written.',
 		illustration: '/downloads/r36s.svg',
+		experimental: true,
+	},
+	{
+		target: 'arm64-rk3566',
+		title: 'RK3566 / RK3568 handhelds',
+		summary:
+			'Anbernic RG353 series, RG503, RG ARC, RG DS, Powkiddy RGB30, RGB20 Pro, X55, MiniLoong Pocket 1 and others. Use the search above to check yours and whether it needs setting up before the first boot. Boot from the first card slot.',
+		media: 'A microSD card of 16 GB or more. About 4 GB to download, 12 GB once written.',
+		illustration: '/downloads/rk3566.svg',
 		experimental: true,
 	},
 ];

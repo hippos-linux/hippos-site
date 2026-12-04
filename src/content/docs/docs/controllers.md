@@ -41,7 +41,7 @@ These work the same in every emulator that supports the action, not just RetroAr
 
 ## Handhelds
 
-On PC handhelds and RK3326 handhelds the built-in controls are set up automatically.
+On PC handhelds and RK3326 and RK3566 handhelds the built-in controls are set up automatically.
 
 **Main Menu** → **Controller & Bluetooth Settings** → **Handheld Controller Settings**
 

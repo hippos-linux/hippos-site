@@ -5,7 +5,7 @@ export function isArch(value: string): value is Arch {
 	return (ARCHES as readonly string[]).includes(value);
 }
 
-export const UPDATE_TARGETS = ['amd64-generic', 'arm64-rpi', 'arm64-rk3326'] as const;
+export const UPDATE_TARGETS = ['amd64-generic', 'arm64-rpi', 'arm64-rk3326', 'arm64-rk3566'] as const;
 export type UpdateTarget = (typeof UPDATE_TARGETS)[number];
 
 export function isUpdateTarget(value: string): value is UpdateTarget {

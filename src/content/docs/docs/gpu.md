@@ -13,6 +13,7 @@ Graphics drivers are chosen automatically at boot. There's nothing to install.
 | **Hybrid laptops** (AMD/Intel + NVIDIA) | Set up at boot |
 | **Raspberry Pi** | V3D (OpenGL ES and Vulkan) |
 | **RK3326 handhelds** | Panfrost (OpenGL ES) |
+| **RK3566 / RK3568 handhelds** | Panfrost (OpenGL ES) |
 
 Most newer emulators expect Vulkan.
 
