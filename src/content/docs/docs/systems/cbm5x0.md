@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `vice_xcbm5x0` ★.<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
 

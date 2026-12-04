@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/dreamcast.webp)"><img src="/docs/art/logos/dreamcast.svg" alt="Dreamcast"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Sega</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/dreamcast/</code></td></tr><tr><th>File types</th><td><code>.cdi</code> <code>.chd</code> <code>.cue</code> <code>.gdi</code> <code>.m3u</code></td></tr><tr><th>Released</th><td>1998</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Flycast</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Sega</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/dreamcast/</code></td></tr><tr><th>File types</th><td><code>.cdi</code> <code>.chd</code> <code>.cue</code> <code>.gdi</code> <code>.m3u</code></td></tr><tr><th>Released</th><td>1998</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Flycast</td></tr></table>
 </aside>
 
 ## About
 
-Sega's last console, released in Japan in November 1998, with a built-in modem and the VMU memory card with its own screen. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Flycast as the default emulator.
+Sega's last console, released in Japan in November 1998, with a built-in modem and the VMU memory card with its own screen. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Flycast as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Flycast](https://github.com/flyinghead/flycast)** | Dreamcast, NAOMI and Atomiswave emulator with upscaling and online play.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `flycast`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

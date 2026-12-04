@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/switch.webp)"><img src="/docs/art/logos/switch.svg" alt="Switch"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Nintendo</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/switch/</code></td></tr><tr><th>File types</th><td><code>.nsp</code> <code>.xci</code></td></tr><tr><th>Released</th><td>2017</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Citron Neo</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Nintendo</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/switch/</code></td></tr><tr><th>File types</th><td><code>.nsp</code> <code>.xci</code></td></tr><tr><th>Released</th><td>2017</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Citron Neo</td></tr></table>
 </aside>
 
 ## About
 
-Nintendo's hybrid console, released in March 2017, which works both as a home console and a handheld. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Citron Neo as the default emulator.
+Nintendo's hybrid console, released in March 2017, which works both as a home console and a handheld. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Citron Neo as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Citron Neo](https://github.com/citron-neo/emulator)** | Nintendo Switch emulator.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 | **[Eden](https://github.com/eden-emulator/mirror)** | Nintendo Switch emulator.<br><small>**Formats:** all · **BIOS:** none</small> | ✔ | ✔ |

@@ -15,7 +15,7 @@ Installed Steam games are added here automatically, along with Steam Big Picture
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Steam](https://store.steampowered.com/)** | Launches your Steam games.<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
 

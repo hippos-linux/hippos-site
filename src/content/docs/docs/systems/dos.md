@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/pc.webp)"><img src="/docs/art/logos/pc.svg" alt="Dos (x86)"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Microsoft</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/dos/</code></td></tr><tr><th>File types</th><td><code>.cue</code> <code>.dos</code> <code>.dosz</code> <code>.iso</code> <code>.m3u</code> <code>.pc</code> <code>.squashfs</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1981</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Microsoft</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/dos/</code></td></tr><tr><th>File types</th><td><code>.cue</code> <code>.dos</code> <code>.dosz</code> <code>.iso</code> <code>.m3u</code> <code>.pc</code> <code>.squashfs</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1981</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
 </aside>
 
 ## About
 
-MS-DOS games for IBM PC compatibles, from the early 1980s to the mid 1990s. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with RetroArch as the default emulator.
+MS-DOS games for IBM PC compatibles, from the early 1980s to the mid 1990s. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with RetroArch as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `dosbox_pure` ★, `dosbox_core`.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 | **[DOSBox Staging](https://www.dosbox-staging.org/)** | Modernised DOSBox for DOS games, with better audio, video and input defaults.<br><small>**Formats:** all except `.zip` · **BIOS:** none</small> | ✔ | ✔ |

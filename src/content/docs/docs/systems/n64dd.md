@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/n64dd.webp)"><img src="/docs/art/logos/n64dd.svg" alt="Nintendo 64 Disk Drive"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Nintendo</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/n64dd/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.n64</code> <code>.ndd</code> <code>.z64</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1999</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Mupen64Plus</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Nintendo</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/n64dd/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.n64</code> <code>.ndd</code> <code>.z64</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1999</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Mupen64Plus</td></tr></table>
 </aside>
 
 ## About
 
-A magnetic disk drive add-on for the Nintendo 64, released only in Japan in 1999. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Mupen64Plus as the default emulator.
+A magnetic disk drive add-on for the Nintendo 64, released only in Japan in 1999. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Mupen64Plus as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Mupen64Plus](https://mupen64plus.org/)** | Standalone Nintendo 64 emulator.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 

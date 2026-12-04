@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/windows9x.webp)"><img src="/docs/art/logos/windows9x.svg" alt="Windows 9x"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Microsoft</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/win98/</code></td></tr><tr><th>File types</th><td><code>.chd</code> <code>.cue</code> <code>.dosz</code> <code>.img</code> <code>.iso</code> <code>.m3u</code> <code>.m3u8</code> <code>.vhd</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1995</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Microsoft</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/win98/</code></td></tr><tr><th>File types</th><td><code>.chd</code> <code>.cue</code> <code>.dosz</code> <code>.img</code> <code>.iso</code> <code>.m3u</code> <code>.m3u8</code> <code>.vhd</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1995</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
 </aside>
 
 ## About
 
-The Windows 9x is a computer by Microsoft. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with RetroArch as the default emulator.
+The Windows 9x is a computer by Microsoft. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with RetroArch as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `dosbox_pure` ★.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 | **[DOSBox-X](https://dosbox-x.com/)** | DOSBox fork aimed at complete DOS and Windows 9x-era PC emulation, including PC-98.<br><small>**Formats:** all · **BIOS:** none</small> | ✔ | ✔ |

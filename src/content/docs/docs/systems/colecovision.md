@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/colecovision.webp)"><img src="/docs/art/logos/colecovision.svg" alt="ColecoVision"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Coleco</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/colecovision/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.bin</code> <code>.col</code> <code>.rom</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1982</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Coleco</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/colecovision/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.bin</code> <code>.col</code> <code>.rom</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1982</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
 </aside>
 
 ## About
 
-The ColecoVision is a console by Coleco. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with RetroArch as the default emulator.
+The ColecoVision is a console by Coleco. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with RetroArch as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `bluemsx`, `gearcoleco` ★, `jollycv`, `openmsx`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[Clock Signal](https://github.com/TomHarte/CLK)** | Latency-focused emulator for many 8- and 16-bit computers and consoles.<br><small>**Formats:** all except `.7z` · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

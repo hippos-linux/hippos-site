@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[xbased](https://github.com/crazyriddler/xbased)** | Original Xbox emulator built from xemu, with squashfs game support.<br><small>**Formats:** all except `.squashfs` · **BIOS:** none</small> | ★ |  |
 | **[xemu](https://xemu.app/)** | Original Xbox emulator.<br><small>**Formats:** all except `.chd` · **BIOS:** see BIOS files below</small> | ✔ |  |

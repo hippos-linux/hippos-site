@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/fmtowns.webp)"><img src="/docs/art/logos/fmtowns.svg" alt="FM-TOWNS"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Fujitsu</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/fmtowns/</code></td></tr><tr><th>File types</th><td><code>.1dd</code> <code>.7z</code> <code>.bin</code> <code>.cdr</code> <code>.chd</code> <code>.cqi</code> <code>.cqm</code> <code>.cue</code> <code>.d77</code> <code>.d88</code> <code>.dfi</code> <code>.dsk</code> <code>.gdi</code> <code>.hfe</code> <code>.imd</code> <code>.iso</code> <code>.m3u</code> <code>.mfi</code> <code>.mfm</code> <code>.nrg</code> <code>.td0</code> <code>.toc</code> <code>.xdf</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1989</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Tsugaru</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Fujitsu</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/fmtowns/</code></td></tr><tr><th>File types</th><td><code>.1dd</code> <code>.7z</code> <code>.bin</code> <code>.cdr</code> <code>.chd</code> <code>.cqi</code> <code>.cqm</code> <code>.cue</code> <code>.d77</code> <code>.d88</code> <code>.dfi</code> <code>.dsk</code> <code>.gdi</code> <code>.hfe</code> <code>.imd</code> <code>.iso</code> <code>.m3u</code> <code>.mfi</code> <code>.mfm</code> <code>.nrg</code> <code>.td0</code> <code>.toc</code> <code>.xdf</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1989</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Tsugaru</td></tr></table>
 </aside>
 
 ## About
 
-The FM-TOWNS is a computer by Fujitsu. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Tsugaru as the default emulator.
+The FM-TOWNS is a computer by Fujitsu. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Tsugaru as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Tsugaru](https://github.com/captainys/TOWNSEMU)** | FM Towns emulator.<br><small>**Formats:** all except `.1dd` `.7z` `.cdr` `.chd` `.cqi` `.cqm` `.dfi` `.dsk` `.gdi` `.hfe` `.imd` `.mfi` `.mfm` `.nrg` `.td0` `.toc` `.zip` · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `geartowns`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

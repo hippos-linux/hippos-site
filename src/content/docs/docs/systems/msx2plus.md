@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/msx2+.webp)"><img src="/docs/art/logos/msx2+.svg" alt="MSX2+"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Microsoft</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/msx2+/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.cas</code> <code>.dsk</code> <code>.m3u</code> <code>.mx2</code> <code>.openmsx</code> <code>.rom</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1988</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>openMSX</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Microsoft</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/msx2+/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.cas</code> <code>.dsk</code> <code>.m3u</code> <code>.mx2</code> <code>.openmsx</code> <code>.rom</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1988</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>openMSX</td></tr></table>
 </aside>
 
 ## About
 
-The MSX2+ is a computer by Microsoft. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with openMSX as the default emulator.
+The MSX2+ is a computer by Microsoft. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with openMSX as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[openMSX](https://openmsx.org/)** | Accurate MSX, MSX2, MSX2+ and turbo R emulator.<br><small>**Formats:** all except `.m3u` · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `bluemsx`, `fmsx`, `openmsx`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

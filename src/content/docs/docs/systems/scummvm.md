@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/scummvm.webp)"><img src="/docs/art/logos/scummvm.svg" alt="ScummVM"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>LucasArts</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/scummvm/</code></td></tr><tr><th>File types</th><td><code>.scummvm</code> <code>.squashfs</code></td></tr><tr><th>Released</th><td>1987</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>ScummVM</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>LucasArts</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/scummvm/</code></td></tr><tr><th>File types</th><td><code>.scummvm</code> <code>.squashfs</code></td></tr><tr><th>Released</th><td>1987</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>ScummVM</td></tr></table>
 </aside>
 
 ## About
 
-The ScummVM is a computer by LucasArts. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with ScummVM as the default emulator.
+The ScummVM is a computer by LucasArts. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with ScummVM as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[ScummVM](https://www.scummvm.org/)** | Runs classic adventure and RPG games by replacing their original engines.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `scummvm`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

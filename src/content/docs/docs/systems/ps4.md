@@ -21,9 +21,26 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[shadPS4](https://shadps4.net/)** | Early PlayStation 4 emulator. Many games don't run yet.<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
+
+## Game folders
+
+Put each game in its own folder ending in `.ps4`, with the game's `eboot.bin` either straight inside it or in a title ID subfolder, for example `Game.ps4/CUSA12345/eboot.bin`.
+
+## Updates
+
+Put the update next to the folder that holds `eboot.bin`, named the same with `-UPDATE` or `-patch` on the end, for example `Game.ps4/CUSA12345-UPDATE`. shadPS4 loads it on top of the game.
+
+## DLC
+
+Put DLC in `/userdata/roms/ps4/DLC/` in a folder named after the game's title ID, one folder per DLC inside it, for example `DLC/CUSA12345/<DLC folder>`. DLC inside the game's own folder isn't found.
+
+## Patches
+
+Some games need patches from the shadPS4 patch repositories to be playable. In desktop mode, open the shadPS4 launcher, download the patches and tick the ones you want. Games started from EmulationStation use the same patches.
+
 
 
 <p class="categories">Categories: <a href="/docs/systems/#consoles">Consoles</a> · Sony</p>

@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/j2me.webp)"><img src="/docs/art/logos/j2me.svg" alt="Java ME"></div>
-<table><tr><th>Type</th><td>handheld</td></tr><tr><th>Manufacturer</th><td>Sun Microsystems</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/j2me/</code></td></tr><tr><th>File types</th><td><code>.jad</code> <code>.jam</code> <code>.jar</code> <code>.kjx</code> <code>.sqc</code></td></tr><tr><th>Released</th><td>1999</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
+<table><tr><th>Type</th><td>handheld</td></tr><tr><th>Manufacturer</th><td>Sun Microsystems</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/j2me/</code></td></tr><tr><th>File types</th><td><code>.jad</code> <code>.jam</code> <code>.jar</code> <code>.kjx</code> <code>.sqc</code></td></tr><tr><th>Released</th><td>1999</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
 </aside>
 
 ## About
 
-The Java ME is a handheld by Sun Microsystems. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with RetroArch as the default emulator.
+The Java ME is a handheld by Sun Microsystems. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with RetroArch as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `squirreljme`, `freej2me_plus` ★.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 

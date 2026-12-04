@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/amigacd32.webp)"><img src="/docs/art/logos/amigacd32.svg" alt="Amiga CD32"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Commodore</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/amigacd32/</code></td></tr><tr><th>File types</th><td><code>.bin</code> <code>.chd</code> <code>.cue</code> <code>.iso</code></td></tr><tr><th>Released</th><td>1993</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Amiberry</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Commodore</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/amigacd32/</code></td></tr><tr><th>File types</th><td><code>.bin</code> <code>.chd</code> <code>.cue</code> <code>.iso</code></td></tr><tr><th>Released</th><td>1993</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Amiberry</td></tr></table>
 </aside>
 
 ## About
 
-The Amiga CD32 is a console by Commodore. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Amiberry as the default emulator.
+The Amiga CD32 is a console by Commodore. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Amiberry as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Amiberry](https://amiberry.com/)** | Amiga emulator based on WinUAE, tuned for Linux and ARM, with WHDLoad support.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `puae`, `amiberry`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

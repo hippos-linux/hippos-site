@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/coco.webp)"><img src="/docs/art/logos/coco.svg" alt="Color Computer"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Tandy Radio Shack</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/coco/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.cas</code> <code>.ccc</code> <code>.dsk</code> <code>.rom</code> <code>.wav</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1980</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>XRoar</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Tandy Radio Shack</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/coco/</code></td></tr><tr><th>File types</th><td><code>.7z</code> <code>.cas</code> <code>.ccc</code> <code>.dsk</code> <code>.rom</code> <code>.wav</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1980</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>XRoar</td></tr></table>
 </aside>
 
 ## About
 
-The Color Computer is a computer by Tandy Radio Shack. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with XRoar as the default emulator.
+The Color Computer is a computer by Tandy Radio Shack. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with XRoar as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[XRoar](https://www.6809.org.uk/xroar/)** | Dragon and Tandy Color Computer emulator.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[MAME](https://www.mamedev.org/)** | Multi-system arcade and computer emulator (GroovyMAME build, with CRT support).<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

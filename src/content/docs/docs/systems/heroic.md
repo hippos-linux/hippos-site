@@ -15,7 +15,7 @@ Start Heroic from here to play your Epic, GOG and Amazon games.
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Heroic](https://heroicgameslauncher.com/)** | Launcher for Epic Games, GOG and Amazon Prime games.<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
 

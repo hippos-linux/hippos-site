@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/enterprise.webp)"><img src="/docs/art/logos/enterprise.svg" alt="Enterprise"></div>
-<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Enterprise Computers</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/enterprise/</code></td></tr><tr><th>File types</th><td><code>.128</code> <code>.bas</code> <code>.cas</code> <code>.cdt</code> <code>.com</code> <code>.dsk</code> <code>.dtf</code> <code>.img</code> <code>.tap</code> <code>.trn</code> <code>.tzx</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1985</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
+<table><tr><th>Type</th><td>computer</td></tr><tr><th>Manufacturer</th><td>Enterprise Computers</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/enterprise/</code></td></tr><tr><th>File types</th><td><code>.128</code> <code>.bas</code> <code>.cas</code> <code>.cdt</code> <code>.com</code> <code>.dsk</code> <code>.dtf</code> <code>.img</code> <code>.tap</code> <code>.trn</code> <code>.tzx</code> <code>.zip</code></td></tr><tr><th>Released</th><td>1985</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
 </aside>
 
 ## About
 
-The Enterprise is a computer by Enterprise Computers. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with RetroArch as the default emulator.
+The Enterprise is a computer by Enterprise Computers. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with RetroArch as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `ep128emu_core` ★.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[Clock Signal](https://github.com/TomHarte/CLK)** | Latency-focused emulator for many 8- and 16-bit computers and consoles.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

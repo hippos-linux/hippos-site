@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/psx.webp)"><img src="/docs/art/logos/psx.svg" alt="PlayStation"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Sony</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/psx/</code></td></tr><tr><th>File types</th><td><code>.cbn</code> <code>.ccd</code> <code>.chd</code> <code>.cue</code> <code>.img</code> <code>.iso</code> <code>.m3u</code> <code>.mdf</code> <code>.pbp</code> <code>.toc</code></td></tr><tr><th>Released</th><td>1994</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Riverhorse</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Sony</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/psx/</code></td></tr><tr><th>File types</th><td><code>.cbn</code> <code>.ccd</code> <code>.chd</code> <code>.cue</code> <code>.img</code> <code>.iso</code> <code>.m3u</code> <code>.mdf</code> <code>.pbp</code> <code>.toc</code></td></tr><tr><th>Released</th><td>1994</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Riverhorse</td></tr></table>
 </aside>
 
 ## About
 
-Sony's first console, released in Japan in December 1994. CD-based, with 3D graphics, and one of the best-selling consoles of its era. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Riverhorse as the default emulator.
+Sony's first console, released in Japan in December 1994. CD-based, with 3D graphics, and one of the best-selling consoles of its era. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Riverhorse as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Riverhorse](https://github.com/thenotoriousfox/riverhorse)** | HippOS's own PlayStation emulator, built from DuckStation, with rollback netplay and a handheld-friendly interface.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `swanstation`, `mednafen_psx_hw`, `pcsx_rearmed`.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |

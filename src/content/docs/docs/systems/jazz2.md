@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/jazz2.webp)"><img src="/docs/art/logos/jazz2.svg" alt="Jazz Jackrabbit 2"></div>
-<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>Epic MegaGames</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/jazz2/</code></td></tr><tr><th>File types</th><td><code>.game</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Jazz² Resurrection</td></tr></table>
+<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>Epic MegaGames</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/jazz2/</code></td></tr><tr><th>File types</th><td><code>.game</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Jazz² Resurrection</td></tr></table>
 </aside>
 
 ## About
 
-Jazz² Resurrection is a reimplementation of Jazz Jackrabbit 2 (1998), with widescreen and controller support. It needs the original game files. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Jazz² Resurrection as the default emulator.
+Jazz² Resurrection is a reimplementation of Jazz Jackrabbit 2 (1998), with widescreen and controller support. It needs the original game files. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Jazz² Resurrection as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Jazz² Resurrection](https://deat.tk/jazz2/)** | Reimplementation of Jazz Jackrabbit 2, using the game's original files.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 

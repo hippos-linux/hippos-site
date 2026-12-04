@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Lindbergh Loader](https://github.com/aderumier/linuxloader)** | Runs Sega Lindbergh arcade games, which are native Linux programs, on modern Linux.<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
 

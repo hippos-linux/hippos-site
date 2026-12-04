@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/vis.webp)"><img src="/docs/art/logos/vis.svg" alt="Tandy Video Information System"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Tandy</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/vis/</code></td></tr><tr><th>File types</th><td><code>.cdr</code> <code>.chd</code> <code>.cue</code> <code>.gdi</code> <code>.iso</code> <code>.nrg</code> <code>.toc</code></td></tr><tr><th>Released</th><td>1992</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Tandy</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/vis/</code></td></tr><tr><th>File types</th><td><code>.cdr</code> <code>.chd</code> <code>.cue</code> <code>.gdi</code> <code>.iso</code> <code>.nrg</code> <code>.toc</code></td></tr><tr><th>Released</th><td>1992</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>RetroArch</td></tr></table>
 </aside>
 
 ## About
 
-The Tandy Video Information System is a console by Tandy. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with RetroArch as the default emulator.
+The Tandy Video Information System is a console by Tandy. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with RetroArch as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `mame` ★.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ | ★ |
 

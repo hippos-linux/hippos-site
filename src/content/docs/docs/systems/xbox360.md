@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Xenia Edge](https://github.com/has207/xenia-edge)** | Xbox 360 emulator fork with a native Linux build.<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
 | **[Xenia Canary](https://github.com/xenia-canary/xenia-canary)** | Xbox 360 emulator (development branch), run through Wine.<br><small>**Formats:** all · **BIOS:** none</small> | ✔ |  |

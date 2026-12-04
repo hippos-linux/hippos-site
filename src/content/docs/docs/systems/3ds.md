@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/3ds.webp)"><img src="/docs/art/logos/3ds.svg" alt="3DS"></div>
-<table><tr><th>Type</th><td>handheld</td></tr><tr><th>Manufacturer</th><td>Nintendo</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/3ds/</code></td></tr><tr><th>File types</th><td><code>.3ds</code> <code>.app</code> <code>.axf</code> <code>.cci</code> <code>.cia</code> <code>.cxi</code> <code>.elf</code> <code>.squashfs</code> <code>.zcci</code> <code>.zcia</code> <code>.zcxi</code></td></tr><tr><th>Released</th><td>2011</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Azahar</td></tr></table>
+<table><tr><th>Type</th><td>handheld</td></tr><tr><th>Manufacturer</th><td>Nintendo</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/3ds/</code></td></tr><tr><th>File types</th><td><code>.3ds</code> <code>.app</code> <code>.axf</code> <code>.cci</code> <code>.cia</code> <code>.cxi</code> <code>.elf</code> <code>.squashfs</code> <code>.zcci</code> <code>.zcia</code> <code>.zcxi</code></td></tr><tr><th>Released</th><td>2011</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Azahar</td></tr></table>
 </aside>
 
 ## About
 
-Nintendo's 3D handheld, released in Japan in February 2011, with a glasses-free 3D top screen. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Azahar as the default emulator.
+Nintendo's 3D handheld, released in Japan in February 2011, with a glasses-free 3D top screen. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Azahar as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Azahar](https://azahar-emu.org/)** | Nintendo 3DS emulator, the continuation of Citra and Lime3DS.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 | **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `azahar`.<br><small>**Formats:** all · **BIOS:** none</small> | ✔ |  |

@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/ikemen.webp)"><img src="/docs/art/logos/ikemen.svg" alt="IKEMEN"></div>
-<table><tr><th>Type</th><td>port</td></tr><tr><th>Manufacturer</th><td>Elecbyte</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/ikemen/</code></td></tr><tr><th>File types</th><td><code>.ikemen</code> <code>.pc</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>IKEMEN GO</td></tr></table>
+<table><tr><th>Type</th><td>port</td></tr><tr><th>Manufacturer</th><td>Elecbyte</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/ikemen/</code></td></tr><tr><th>File types</th><td><code>.ikemen</code> <code>.pc</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>IKEMEN GO</td></tr></table>
 </aside>
 
 ## About
 
-On HippOS, IKEMEN runs on PC, Raspberry Pi and RK3326 handhelds, with IKEMEN GO as the default emulator.
+On HippOS, IKEMEN runs on PC, Raspberry Pi and ARM handhelds, with IKEMEN GO as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[IKEMEN GO](https://github.com/ikemen-engine/Ikemen-GO)** | Open-source fighting game engine compatible with M.U.G.E.N content.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 

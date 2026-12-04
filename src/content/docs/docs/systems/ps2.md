@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/ps2.webp)"><img src="/docs/art/logos/ps2.svg" alt="PlayStation 2"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Sony</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/ps2/</code></td></tr><tr><th>File types</th><td><code>.bin</code> <code>.chd</code> <code>.cso</code> <code>.dump</code> <code>.gz</code> <code>.img</code> <code>.iso</code> <code>.m3u</code> <code>.mdf</code> <code>.nrg</code></td></tr><tr><th>Released</th><td>2000</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>ARMSX2 / PCSX2</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>Manufacturer</th><td>Sony</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/ps2/</code></td></tr><tr><th>File types</th><td><code>.bin</code> <code>.chd</code> <code>.cso</code> <code>.dump</code> <code>.gz</code> <code>.img</code> <code>.iso</code> <code>.m3u</code> <code>.mdf</code> <code>.nrg</code></td></tr><tr><th>Released</th><td>2000</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>ARMSX2 / PCSX2</td></tr></table>
 </aside>
 
 ## About
 
-Sony's second console, released in Japan in March 2000 and the best-selling console of all time. Plays DVD-based games and most original PlayStation games. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with PCSX2 as the default on PC and ARMSX2 on Raspberry Pi and RK3326.
+Sony's second console, released in Japan in March 2000 and the best-selling console of all time. Plays DVD-based games and most original PlayStation games. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with PCSX2 as the default on PC and ARMSX2 on Raspberry Pi and ARM handhelds.
 
 ## Getting ROMs
 
@@ -21,11 +21,11 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[ARMSX2](https://github.com/ARMSX2/ARMSX2)** | PlayStation 2 emulator for ARM64, based on PCSX2.<br><small>**Formats:** all except `.m3u` · **BIOS:** see BIOS files below</small> |  | ★ |
 | **[PCSX2](https://pcsx2.net/)** | PlayStation 2 emulator with upscaling and widescreen patches.<br><small>**Formats:** all except `.m3u` · **BIOS:** see BIOS files below</small> | ★ |  |
-| **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `pcsx2`, `armsx2` (Pi / RK3326).<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |
+| **[RetroArch](https://www.retroarch.com/)** | Frontend for libretro cores, with shaders, rewind, netplay and RetroAchievements. Cores: `pcsx2`, `armsx2` (Pi / ARM).<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ✔ | ✔ |
 | **[Play!](https://purei.org/)** | PlayStation 2 emulator that needs no BIOS.<br><small>**Formats:** all except `.m3u` · **BIOS:** none</small> | ✔ | ✔ |
 
 ## Bios Files

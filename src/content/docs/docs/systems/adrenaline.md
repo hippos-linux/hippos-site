@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Windows Arcade Loader](https://github.com/aderumier/windowsarcadeloader)** | Runs PC-based arcade games (Taito Type X, NESiCA and similar).<br><small>**Formats:** all · **BIOS:** none</small> | ★ |  |
 

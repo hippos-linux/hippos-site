@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/sonic3-air.webp)"><img src="/docs/art/logos/sonic3-air.svg" alt="Sonic 3 A.I.R."></div>
-<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>Sega</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/sonic3-air/</code></td></tr><tr><th>File types</th><td><code>.s3air</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Sonic 3 A.I.R.</td></tr></table>
+<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>Sega</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/sonic3-air/</code></td></tr><tr><th>File types</th><td><code>.s3air</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Sonic 3 A.I.R.</td></tr></table>
 </aside>
 
 ## About
 
-Sonic 3 A.I.R. (Angel Island Revisited) remasters Sonic 3 & Knuckles in widescreen, with fixes and extras. It runs from the original Mega Drive ROM. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Sonic 3 A.I.R. as the default emulator.
+Sonic 3 A.I.R. (Angel Island Revisited) remasters Sonic 3 & Knuckles in widescreen, with fixes and extras. It runs from the original Mega Drive ROM. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Sonic 3 A.I.R. as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Sonic 3 A.I.R.](https://sonic3air.org/)** | Sonic 3 & Knuckles remastered in widescreen, running from the original Mega Drive ROM.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 

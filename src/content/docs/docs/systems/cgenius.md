@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/cgenius.webp)"><img src="/docs/art/logos/cgenius.svg" alt="Commander Genius"></div>
-<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>The Commander Genius Team</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/cgenius/</code></td></tr><tr><th>File types</th><td><code>.cgenius</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Commander Genius</td></tr></table>
+<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>The Commander Genius Team</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/cgenius/</code></td></tr><tr><th>File types</th><td><code>.cgenius</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Commander Genius</td></tr></table>
 </aside>
 
 ## About
 
-Commander Genius is a modern engine for id Software's Commander Keen games, episodes 1 to 6, with widescreen, smoothing filters and controller support. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Commander Genius as the default emulator.
+Commander Genius is a modern engine for id Software's Commander Keen games, episodes 1 to 6, with widescreen, smoothing filters and controller support. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Commander Genius as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Commander Genius](https://gitlab.com/Dringgstein/Commander-Genius)** | Modern engine for the Commander Keen games, with widescreen, filters and controller support.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 

@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/fallout2-ce.webp)"><img src="/docs/art/logos/fallout2-ce.svg" alt="Fallout 2"></div>
-<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>Interplay</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/fallout2-ce/</code></td></tr><tr><th>File types</th><td><code>.f2ce</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Fallout 2 Community Edition</td></tr></table>
+<table><tr><th>Type</th><td>game engine</td></tr><tr><th>Manufacturer</th><td>Interplay</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/fallout2-ce/</code></td></tr><tr><th>File types</th><td><code>.f2ce</code></td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Fallout 2 Community Edition</td></tr></table>
 </aside>
 
 ## About
 
-Fallout 2 Community Edition is a reimplementation of the 1998 role-playing game's engine, with higher resolutions and fixes. It needs the original game files. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Fallout 2 Community Edition as the default emulator.
+Fallout 2 Community Edition is a reimplementation of the 1998 role-playing game's engine, with higher resolutions and fixes. It needs the original game files. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Fallout 2 Community Edition as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Fallout 2 Community Edition](https://github.com/alexbatalov/fallout2-ce)** | Fully working reimplementation of the Fallout 2 engine, with higher resolutions.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 

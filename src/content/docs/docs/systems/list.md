@@ -10,7 +10,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 | 1976 | [Channel-F](/docs/systems/channelf/) | Fairchild | `channelf` | ✔ | ✔ |
 | 1977 | [Atari 2600](/docs/systems/atari2600/) | Atari | `atari2600` | ✔ | ✔ |
@@ -97,7 +97,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 | 1979 | [LCD Games](/docs/systems/lcdgames/) |  | `lcdgames` | ✔ | ✔ |
 | 1980 | [Game and Watch](/docs/systems/gameandwatch/) | Nintendo | `gameandwatch` | ✔ | ✔ |
@@ -147,7 +147,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 | 1994 | [Sega 32X](/docs/systems/sega32x/) | Sega | `sega32x` | ✔ | ✔ |
 | 1994 | [Super Game Boy](/docs/systems/sgb/) | Nintendo | `sgb` | ✔ | ✔ |
@@ -161,7 +161,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 | 1959 | [PDP-1](/docs/systems/pdp1/) | Digital Equipment Corporation | `pdp1` | ✔ | ✔ |
 | 1977 | [Apple II](/docs/systems/apple2/) | Apple | `apple2` | ✔ | ✔ |
@@ -246,7 +246,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 | 1970 | [Arcade](/docs/systems/arcade/) |  | `arcade` | ✔ | ✔ |
 | 1970 | [DICE](/docs/systems/dice/) |  | `dice` | ✔ | ✔ |
@@ -294,7 +294,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 | 2000 | [Visual Pinball X](/docs/systems/vpinball/) | Randy Davis | `vpinball` | ✔ | ✔ |
 
@@ -304,7 +304,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 |  | [Cannonball](/docs/systems/cannonball/) | Chris White | `cannonball` | ✔ | ✔ |
 |  | [Commander Genius](/docs/systems/cgenius/) | The Commander Genius Team | `cgenius` | ✔ | ✔ |
@@ -342,7 +342,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 |  | [2048](/docs/systems/2048/) | Gabriele Cirulli | `2048` | ✔ | ✔ |
 |  | [Anarch](/docs/systems/anarch/) | drummyfish | `anarch` | ✔ | ✔ |
@@ -363,7 +363,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 |  | [Pygame](/docs/systems/pygame/) | Pygame Team | `pygame` | ✔ | ✔ |
 
@@ -373,7 +373,7 @@ Every system HippOS supports, by type and release year. The [gallery](/docs/syst
 
 <div class="systems-table">
 
-| Year | System | Maker | Folder | PC | Pi / RK3326 |
+| Year | System | Maker | Folder | PC | Pi / ARM |
 |---|---|---|---|:-:|:-:|
 |  | [Android Apps](/docs/systems/androidapps/) | Google | `androidapps` | ✔ | ✔ |
 |  | [Android Games](/docs/systems/androidgames/) | Google | `androidgames` | ✔ | ✔ |

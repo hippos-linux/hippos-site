@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[xemu (Chihiro)](https://github.com/Tovarichtch/xemu)** | xemu fork for Sega Chihiro arcade games.<br><small>**Formats:** all · **BIOS:** see BIOS files below</small> | ★ |  |
 

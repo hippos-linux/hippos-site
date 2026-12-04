@@ -6,12 +6,12 @@ editUrl: false
 
 <aside class="infobox">
 <div class="infobox-art" style="background-image:url(/docs/art/worlds/pyxel.webp)"><img src="/docs/art/logos/pyxel.svg" alt="Pyxel"></div>
-<table><tr><th>Type</th><td>console</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/pyxel/</code></td></tr><tr><th>File types</th><td><code>.py</code> <code>.pyxapp</code></td></tr><tr><th>Released</th><td>2021</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and RK3326 handhelds</td></tr><tr><th>Default</th><td>Pyxel</td></tr></table>
+<table><tr><th>Type</th><td>console</td></tr><tr><th>ROM folder</th><td><code>/userdata/roms/pyxel/</code></td></tr><tr><th>File types</th><td><code>.py</code> <code>.pyxapp</code></td></tr><tr><th>Released</th><td>2021</td></tr><tr><th>Runs on</th><td>PC<br>Raspberry Pi and ARM handhelds</td></tr><tr><th>Default</th><td>Pyxel</td></tr></table>
 </aside>
 
 ## About
 
-The Pyxel is a console. On HippOS it runs on PC, Raspberry Pi and RK3326 handhelds, with Pyxel as the default emulator.
+The Pyxel is a console. On HippOS it runs on PC, Raspberry Pi and ARM handhelds, with Pyxel as the default emulator.
 
 ## Getting ROMs
 
@@ -21,7 +21,7 @@ After adding games: **Main Menu** → **Game Settings** → **Update Gamelists**
 
 ## Emulators
 
-| Emulator (★ default) | About | PC | Pi / RK3326 |
+| Emulator (★ default) | About | PC | Pi / ARM |
 |---|---|:-:|:-:|
 | **[Pyxel](https://github.com/kitao/pyxel)** | Runs games made with the Pyxel retro game engine.<br><small>**Formats:** all · **BIOS:** none</small> | ★ | ★ |
 
